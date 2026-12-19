@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#d9e7d8"><title>項脊軒・尋光之旅｜高一國文互動學習</title>
+<style>
+:root{--ink:#455c55;--muted:#75877e;--leaf:#668c7a;--cream:#fffdf3;--line:#dce7d6;--pink:#f0d4d4;--gold:#d6a96e}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(145deg,#dfece6,#f6eee6 50%,#dae4e5);color:var(--ink);font:16px/1.65 "Noto Serif TC","PingFang TC","Microsoft JhengHei",serif}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #a5b58b;outline-offset:3px}button:disabled{cursor:default}main{max-width:1100px;margin:auto;padding:16px 16px 50px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 13px}h1{font-size:clamp(25px,3.8vw,44px);line-height:1.25;letter-spacing:.12em;margin:4px 0}small{color:var(--muted)}.pill{background:#fff9e9de;border:1px solid #d9e2cf;padding:9px 12px;border-radius:40px;white-space:nowrap}.hero{position:relative;isolation:isolate;height:clamp(300px,43vw,510px);overflow:hidden;border-radius:28px;border:6px solid #fffef5;box-shadow:0 18px 50px #57746c38;background:#c5ded7}.scene{width:100%;height:100%;position:absolute;inset:0}.haze{position:absolute;inset:0;background:linear-gradient(180deg,#fff5e535 0%,transparent 56%,#e1eacb33 100%);pointer-events:none}.titlecard{position:absolute;top:6%;left:5%;padding:17px 23px;background:#fffef2cd;box-shadow:0 10px 28px #53685b18;border:1px solid #fffefa;border-radius:22px;max-width:min(70%,400px);backdrop-filter:blur(8px)}.titlecard h2{font-size:clamp(20px,3.6vw,37px);margin:0;color:#4f7163;letter-spacing:.13em}.titlecard p{margin:4px 0 0;font-size:clamp(12px,1.5vw,15px);color:#74867d}.firefly{position:absolute;width:8px;height:8px;background:#fff7c6;border-radius:50%;box-shadow:0 0 18px 5px #fff2ab;animation:float 5s infinite alternate ease-in-out}.firefly:nth-of-type(2){left:14%;top:70%}.firefly:nth-of-type(3){left:53%;top:33%;animation-delay:-2s}.firefly:nth-of-type(4){left:79%;top:58%;animation-delay:-3.4s}.firefly:nth-of-type(5){left:68%;top:17%;animation-delay:-1s}@keyframes float{to{transform:translate(22px,-24px);opacity:.35}}.mist{position:absolute;left:0;bottom:0;width:100%;height:18%;background:linear-gradient(transparent,#f3f5e4aa);pointer-events:none}.companion{position:absolute;right:3%;bottom:1%;display:flex;align-items:center;gap:8px;filter:drop-shadow(0 7px 8px #69807055)}.companion svg{width:clamp(78px,15vw,150px);animation:bob 3.5s ease-in-out infinite}.speech{background:#fffdf0df;border-radius:16px 16px 5px 16px;padding:7px 13px;max-width:175px;font-size:13px}@keyframes bob{50%{transform:translateY(-9px)}}.layout{display:grid;grid-template-columns:1.6fr .85fr;gap:17px;margin-top:18px}.panel{background:#fffdf2e8;border:1px solid #fff;border-radius:23px;padding:22px;box-shadow:0 9px 26px #657b7020;backdrop-filter:blur(7px)}.topline{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;color:#7c9386;font-size:14px}.question{font-size:clamp(20px,2.5vw,27px);font-weight:bold;line-height:1.6;margin:12px 0 18px;min-height:42px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:11px}.answer{border:1.5px solid #d2dfd3;background:#f6faf4;padding:13px 14px;border-radius:15px;color:#4d675a;text-align:left;min-height:66px;transition:transform .15s,background .15s,box-shadow .15s}.answer:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 5px 15px #56735d22;background:#edf6e9}.answer.good{background:#d9f1db;border-color:#82ae85}.answer.bad{background:#f9dfdc;border-color:#dba7a0}.feedback{min-height:75px;padding:13px 15px;margin-top:13px;border-radius:15px;background:#f7f0e5;color:#657165;white-space:pre-wrap}.feedback.correct{background:#e4f2df}.feedback.wrong{background:#f8e9e2}.next{display:block;width:100%;border:0;border-radius:14px;background:#759d88;color:white;font-weight:bold;margin-top:14px;padding:13px 16px}.next:not(:disabled):hover{background:#5b806b}.next:disabled{opacity:.48}.chapterlist{display:grid;gap:8px;margin:12px 0 18px}.chapter{border:1px solid #dae4d9;background:#f8f9ef;border-radius:13px;padding:10px 11px;display:flex;justify-content:space-between;align-items:center;text-align:left;color:var(--ink);gap:12px}.chapter.selected{border-color:#82a894;background:#e6f2e8}.chapter .num{font-size:12px;color:#83958a}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.stat{border:1px solid #e3e7d7;border-radius:14px;background:#fbf7e9;padding:10px}.stat b{font-size:22px;color:#688b79;display:block;font-variant-numeric:tabular-nums}.stat span{font-size:12px;color:#829287}.controls{display:flex;flex-wrap:wrap;gap:8px}.controls button{background:#f8f9ed;color:#597162;border:1px solid #dce5d9;border-radius:14px;padding:9px 12px;min-height:43px}.controls button.active{background:#d9e9da;border-color:#85ad96}progress{width:100%;height:11px;accent-color:#8caa8e}footer{text-align:center;color:#84998d;font-size:12px;margin-top:17px}.footnote{font-size:12px;margin:10px 0 0;color:#87978a}@media(max-width:790px){.layout{grid-template-columns:1fr}.hero{height:clamp(330px,70vw,520px)}.titlecard{max-width:76%;padding:11px 15px}.speech{max-width:100px;font-size:11px}.panel{padding:17px}}@media(max-width:470px){.answers{grid-template-columns:1fr}.hero{height:340px}.companion{right:1%}.companion svg{width:76px}.speech{max-width:90px}.titlecard h2{letter-spacing:.02em}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><main><header><div><small>✦ 高一國文 ・ 明代散文 ・ 國學常識</small><h1>項脊軒・尋光之旅</h1></div><span class="pill">✧ 古宅記憶探索</span></header>
+<section class="hero" aria-label="柔和水彩風格的項脊軒古宅庭院">
+<svg class="scene" viewBox="0 0 1100 610" preserveAspectRatio="xMidYMid slice" role="img" aria-label="層層青山、晨霧、古宅、枇杷樹、石橋與提燈小旅人">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d7e7e3"/><stop offset=".6" stop-color="#f7e6d6"/><stop offset="1" stop-color="#ebebd4"/></linearGradient><radialGradient id="sun"><stop stop-color="#fff4d7" stop-opacity=".95"/><stop offset="1" stop-color="#ffdfc3" stop-opacity="0"/></radialGradient><linearGradient id="ground" x2=".1" y2="1"><stop stop-color="#a6bf9e"/><stop offset="1" stop-color="#789c89"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#b7dbd7"/><stop offset="1" stop-color="#84b7b2"/></linearGradient><filter id="blur"><feGaussianBlur stdDeviation="15"/></filter></defs>
+<rect width="1100" height="610" fill="url(#sky)"/><circle cx="797" cy="153" r="215" fill="url(#sun)"/>
+<path d="M0 310Q100 175 205 280T415 245T670 285T920 208T1100 255V610H0Z" fill="#bfd0c7" opacity=".54"/>
+<path d="M0 360Q145 254 300 318T590 288T860 330T1100 274V610H0Z" fill="#a9c7bd" opacity=".58"/>
+<path d="M0 405Q150 341 300 385T600 361T900 386T1100 330V610H0Z" fill="#96b6a4" opacity=".6"/>
+<ellipse cx="605" cy="345" rx="580" ry="35" fill="#fff8e6" opacity=".6" filter="url(#blur)"/>
+<path d="M0 443Q175 392 350 429T700 427T1100 409V610H0Z" fill="url(#ground)"/>
+<path d="M475 498Q640 444 795 478T1100 500V610H460Z" fill="url(#water)" opacity=".86"/><path d="M510 516Q708 478 930 515M547 551Q754 519 1040 551M502 582Q706 550 990 588" stroke="#e6f5e6" stroke-width="4" opacity=".64" fill="none"/>
+<g transform="translate(195 235)"><path d="M10 101L160 18 333 98 333 108 10 108Z" fill="#697f7c"/><path d="M27 102L155 40 317 102V225H27Z" fill="#eadac3"/><path d="M0 104L161 4 345 104 336 116 161 32 14 117Z" fill="#637e78"/><path d="M40 112V225M310 112V225" stroke="#ab987c" stroke-width="15"/><path d="M135 136H230V225H135Z" fill="#a0ac93" stroke="#8f8776" stroke-width="8"/><path d="M163 136V225M203 136V225" stroke="#e7dfc8" stroke-width="4"/><path d="M53 135H117V189H53Z" fill="#bdd1bf" stroke="#937f69" stroke-width="7"/><path d="M245 135H302V189H245Z" fill="#bdd1bf" stroke="#937f69" stroke-width="7"/><path d="M0 226H341" stroke="#dacbb0" stroke-width="15"/></g>
+<path d="M0 575Q130 520 265 563Q375 520 478 547V610H0Z" fill="#86a58c"/><path d="M0 590Q130 548 260 590T520 575V610H0Z" fill="#729886"/>
+<g transform="translate(820 127)"><path d="M91 390Q117 256 99 106" stroke="#7d907c" stroke-width="39" stroke-linecap="round" fill="none"/><path d="M94 251Q26 185 0 167M103 204Q173 157 198 124" fill="none" stroke="#839c82" stroke-width="21" stroke-linecap="round"/><g fill="#9ebba0"><circle cx="35" cy="132" r="77"/><circle cx="132" cy="96" r="86"/><circle cx="195" cy="147" r="77"/><circle cx="113" cy="177" r="96"/></g><g fill="#bbcfac" opacity=".7"><circle cx="39" cy="114" r="57"/><circle cx="152" cy="78" r="63"/><circle cx="203" cy="131" r="48"/></g><g fill="#f2d494"><circle cx="40" cy="176" r="9"/><circle cx="142" cy="147" r="11"/><circle cx="208" cy="185" r="8"/><circle cx="110" cy="208" r="10"/><circle cx="194" cy="92" r="9"/><circle cx="71" cy="82" r="9"/></g></g>
+<path d="M520 590Q620 510 726 538Q794 557 860 603" stroke="#d2cdb4" stroke-width="40" fill="none" stroke-linecap="round"/><path d="M537 589Q627 523 725 550Q792 571 855 606" stroke="#f6e9d3" stroke-width="22" fill="none" stroke-linecap="round"/>
+<g transform="translate(581 400)"><ellipse cx="44" cy="167" rx="50" ry="15" fill="#6c898066"/><path d="M36 82Q4 113 7 164Q43 186 90 162Q82 119 59 83Z" fill="#dbe3c9" stroke="#9aaa9a" stroke-width="4"/><path d="M40 83L54 165" stroke="#a6bcac" stroke-width="4"/><circle cx="47" cy="55" r="39" fill="#f6dcc4"/><path d="M8 58Q-2 13 43 6Q95 7 88 60Q69 29 23 43Z" fill="#6c7774"/><path d="M18 15Q42-14 72 11L83 26 13 33Z" fill="#c9d3b4" stroke="#829e91" stroke-width="5"/><circle cx="34" cy="59" r="3.5" fill="#5e7169"/><circle cx="62" cy="59" r="3.5" fill="#5e7169"/><ellipse cx="23" cy="68" rx="9" ry="4" fill="#ebadab" opacity=".7"/><ellipse cx="73" cy="68" rx="9" ry="4" fill="#ebadab" opacity=".7"/><path d="M41 74Q48 80 55 74" stroke="#b9867d" stroke-width="2.5" fill="none"/><path d="M88 107L122 82" stroke="#847667" stroke-width="6" stroke-linecap="round"/><ellipse cx="128" cy="78" rx="20" ry="22" fill="#f9dda1" opacity=".77" stroke="#d6ac75" stroke-width="3"/><path d="M116 70V87M139 70V87" stroke="#ad8d5c" stroke-width="3"/></g>
+<g fill="#b2cba8" opacity=".8"><ellipse cx="80" cy="505" rx="92" ry="31"/><ellipse cx="350" cy="496" rx="66" ry="26"/><ellipse cx="1030" cy="535" rx="100" ry="38"/></g>
+<g fill="#f2d0cf" opacity=".85"><circle cx="86" cy="497" r="8"/><circle cx="310" cy="493" r="7"/><circle cx="950" cy="556" r="7"/><circle cx="995" cy="492" r="8"/></g>
+</svg><div class="haze"></div><div class="firefly"></div><div class="firefly"></div><div class="firefly"></div><div class="firefly"></div><div class="mist"></div>
+<div class="titlecard"><h2>拾起光裡的故事</h2><p>穿過百年書齋，聽見藏在字句裡的思念。</p></div>
+<div class="companion"><span class="speech" id="speech">一起尋找回憶的光吧！</span><svg viewBox="0 0 140 145" role="img" aria-label="可愛的小光靈"><defs><radialGradient id="fur"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#ebd7b3"/></radialGradient></defs><path d="M50 45Q21 2 12 25Q10 43 40 59M89 44Q118 1 128 27Q127 42 99 57" fill="#fff0d8" stroke="#d4bd9a" stroke-width="3"/><ellipse cx="70" cy="90" rx="58" ry="47" fill="url(#fur)" stroke="#d4c49e" stroke-width="3"/><circle cx="50" cy="90" r="7" fill="#64756b"/><circle cx="91" cy="90" r="7" fill="#64756b"/><circle cx="48" cy="87" r="2" fill="white"/><circle cx="89" cy="87" r="2" fill="white"/><ellipse cx="33" cy="106" rx="11" ry="5" fill="#eeb8b4"/><ellipse cx="107" cy="106" rx="11" ry="5" fill="#eeb8b4"/><path d="M62 111Q70 118 78 111" stroke="#b58d7f" stroke-width="3" stroke-linecap="round" fill="none"/><path d="M70 7L76 24 95 29 76 35 70 52 64 35 45 29 64 24Z" fill="#ffe0a4"/></svg></div>
+</section>
+<div class="layout"><section class="panel" aria-label="問答挑戰"><div class="topline"><span id="stage">第 1 章</span><span id="category">課文理解</span></div><div id="question" class="question" aria-live="polite"></div><div id="answers" class="answers"></div><div id="feedback" class="feedback" role="status" aria-live="polite">選擇你認為正確的答案，讓記憶的光點重新亮起。</div><button class="next" id="next" disabled>繼續尋光 ✦</button></section><aside class="panel"><h2 style="font-size:21px;margin:0">✧ 六段時光</h2><small>點選章節，探索不同回憶</small><div class="chapterlist" id="chapters"></div><progress id="progress" max="1" value="0"></progress><div class="stats"><div class="stat"><b id="correct">0</b><span>答對次數</span></div><div class="stat"><b id="done">0</b><span>已熟悉題目</span></div><div class="stat"><b id="wrong">0</b><span>待複習題目</span></div><div class="stat"><b id="total">0</b><span>練習總次數</span></div></div><div class="controls"><button id="review">錯題複習</button><button id="music">♫ 開啟音樂</button><button id="reset">重置紀錄</button></div><p class="footnote">答錯題目會增加出現機率；答對會降低重複率。進度只儲存於目前瀏覽器。</p></aside></div><footer>歸有光《項脊軒志》・高一國文互動學習｜手機、電腦皆可使用</footer></main>
+<script>
+"use strict";
+const names=["晨光・百年老屋","清風・桂影庭院","暖光・祖母的象笏","暮色・故人的足跡","星夜・國學藏書閣","微光・枇杷樹下"];
+// 題型：分類|題幹|正解|干擾1|干擾2|干擾3|解析，每個章節依序排列。
+const data=[
+[
+"課文|項脊軒原是什麼地方？|舊南閣子|家族祠堂|花園亭台|祖母臥室|開篇「項脊軒，舊南閣子也」直接點出。",
+"字義|「室僅方丈」的「方丈」是？|一丈見方|住持和尚|高度一丈|十丈見方|「方丈」說明房間狹小，約長寬各一丈。",
+"字音|「修葺」的「葺」讀作？|ㄑㄧˋ|ㄐㄧˊ|ㄑㄧˇ|ㄑㄧˊ|「葺」讀ㄑㄧˋ，修葺即修理房屋。",
+"理解|軒內原先有什麼困擾？|漏雨、昏暗|門窗過多|屋頂太高|屋外太吵|「百年老屋，塵泥滲漉，雨澤下注」且日過午已昏。",
+"字義|「雨澤下注」中的「下」表示？|向下|下令|停止|下棋|「下」作狀語，表示雨水向下流。",
+"字義|「每移案」中的「案」指？|書桌|案件|計畫|書信|案是桌子，作者移動書桌。",
+"翻譯|「室始洞然」最貼近哪種意思？|屋內才變得明亮|屋內忽然破洞|屋子開始震動|屋內更加陰暗|修葺後「日影反照」，室內才明亮。",
+"課文|作者如何改善室內採光？|開窗築牆導引日光|鑿天井引雨|移走整座屋頂|在屋內燃火|「前闢四窗，垣牆周庭，以當南日」。",
+"理解|「借書滿架，偃仰嘯歌」呈現作者何種心情？|讀書自得的閒適|懼怕考試|思念遠客|官場失意|書齋生活簡樸而自得其樂。",
+"理解|「萬籟有聲」想呈現什麼特色？|環境極靜，細聲可聞|庭院人聲鼎沸|雷聲轟鳴|車馬不息|藉細微聲音反襯軒中幽靜。",
+"字義|「凡再變矣」的「再」是？|兩次|再次一次|三次|許多次|古文「再」常作兩次，不是現代的又一次。",
+"修辭|「桂影斑駁，風移影動」主要寫什麼？|光影隨風變化|山川壯闊|市集熱鬧|雨雪侵襲|寫桂影搖曳，描繪庭院靜美。"
+],
+[
+"字義|「亦遂增勝」的「勝」意為？|美景、佳境|獲得勝利|戰勝敵人|負擔|庭院增植花木後，景致更加優美。",
+"課文|作者在庭中種植哪些植物？|蘭、桂、竹、木|松、梅、菊、荷|柳、桃、菊、桑|柏、蓮、蘆、葦|「又雜植蘭桂竹木於庭」。",
+"課文|「三五之夜」指哪一晚？|農曆十五|農曆初三|農曆初五|農曆二十三|三五為三乘五，即十五，通常指月圓之夜。",
+"課文|「明月半牆」描寫什麼景物？|月光映照牆面|牆體倒塌|日光入室|燈籠滿牆|月光照在半面牆上，呈現夜景。",
+"理解|「珊珊可愛」在此形容？|桂樹枝影搖曳美好|祖母服飾|妻子歌聲|書架整齊|描寫桂影隨風搖動的可愛情態。",
+"字義|「小鳥時來啄食」的「時」是？|不時、偶爾|同時|時代|整日|指小鳥偶爾來啄食。",
+"理解|小鳥「人至不去」暗示庭院？|幽靜安適|充滿危險|經常有人狩獵|人聲喧嘩|人來鳥不驚，突顯環境清幽。",
+"課文|作者起初描述書齋樂趣，主要是？|讀書與賞景|遊山玩水|宴飲歌舞|策馬馳騁|從借書滿架到庭院賞景，都是讀書閒趣。",
+"字義|「偃仰嘯歌」的「偃仰」是？|俯仰、自在活動|躲在牆後|端坐不動|睡到中午|意指自由俯仰，表現閒適。",
+"課文|「庭階寂寂」中重疊詞營造？|庭院安靜|天色陰暗|人潮眾多|風雨急促|「寂寂」加強空間靜謐感。",
+"理解|「多可喜，亦多可悲」在結構上具有？|承上啟下的轉折作用|純粹寫景|只交代年代|總結功名|從書齋之喜轉入家族與親人之悲。",
+"修辭|「萬籟有聲」常被用來說明何種寫法？|以聲襯靜|以動襯忙|借代人物|排比議論|靜到能聽見萬物微聲，是以聲襯靜。"
+],
+[
+"人物|「大母」指的是誰？|祖母|母親|伯母|妻子|古漢語「大母」即祖母。",
+"課文|祖母來到書齋，見作者讀書有何反應？|關心並勉勵|嚴厲責罵|要求休學|命其遠行|祖母「久不見若影」又談家族讀書希望。",
+"字義|「大母過余曰」的「過」是？|探望|勝過|錯誤|經過而不入|此處指祖母來探望作者。",
+"字義|「吾兒，久不見若影」的「若」指？|你|如果|好像|像這樣|「若」是第二人稱代詞。",
+"字義|「比去，以手闔門」的「比」是？|等到|比較|並排|接近|「比去」表示等到祖母離去。",
+"字義|「闔門」的「闔」是？|關上|打開|修理|推倒|闔是關閉，祖母離去時輕輕關門。",
+"人物|祖母拿給作者的是什麼？|象笏|玉佩|官印|古琴|祖母持象笏，寓意期望孫兒成器。",
+"國學|古代「笏」主要用途是？|官員朝見時所持的手板|農具|兵器|書畫卷軸|笏是官員上朝持用的手板。",
+"理解|祖母拿出象笏寄託？|期待作者取得功名|希望作者經商|希望作者學醫|催促作者搬家|「他日汝當用之」，流露殷切期望。",
+"理解|祖母離去後作者「長號不自禁」，因為？|感念祖母期許與親情|被責罰|功名已成|房屋失火|回想長輩的期待與溫情，難以自抑。",
+"字義|「瞻顧遺跡」的「瞻顧」意為？|回顧、看著|瞪眼責備|往前奔走|閉目休息|看著舊跡回想親人。",
+"修辭|祖母「以手闔門」主要運用？|細節動作刻畫人物|誇飾戰爭|排比議論|借代朝代|細微動作傳達祖母體貼與慈愛。"
+],
+[
+"課文|「諸父異爨」的「異爨」指？|分家，各自開伙|共同祭祖|出外讀書|同居一室|爨是煮飯，異爨是分家。",
+"字義|「往往而是」的「往往」意為？|處處|常常|偶爾|忽然|古義是處處都如此，與現代頻率義不同。",
+"課文|作者感到家族逐漸分離，表現在？|庭中小門牆增多|人人共食|宅院擴張|親友齊聚|東犬西吠、客踰庖而宴，隔閡漸生。",
+"字義|「東犬西吠」反映什麼現象？|居住分隔，各家相擾|犬隻學會歌唱|夜間狩獵|祭祀之禮|從犬吠方向寫家族分居的混亂。",
+"課文|「客踰庖而宴」的「庖」指？|廚房|書房|庭院|祠堂|庖是廚房，反映分家後格局變化。",
+"字義|「凡再變矣」指家中格局？|改變兩次|只變一次|變了三十次|完全沒變|凡是總共，再是兩次。",
+"理解|「庭中始為籬，已為牆」象徵？|親族隔閡日益加深|交往更密切|戰爭防禦|屋宅荒廢|籬笆變圍牆，寫出分家後的疏離。",
+"人物|「某所，而母立於茲」是誰追憶的話？|老嫗|祖母|妻子|父親|老嫗曾服侍母親，向作者回憶舊事。",
+"字義|「而母立於茲」中的「而」通？|爾（你的）|如（如果）|耳（而已）|已（停止）|「而」通「爾」，意為你的母親。",
+"理解|母親隔門問「兒寒乎？欲食乎？」展現？|母愛關懷|嚴厲教訓|責怪婢女|對功名的渴望|從一句生活中的問話寫出母愛。",
+"字義|「嫗每謂余曰」的「嫗」是？|年長婦女|年輕男子|貴族少年|官員|嫗是年長的婦女。",
+"理解|作者聽老嫗說母親往事，反應為何？|語未畢，余泣|欣然大笑|轉身離去|立即入睡|母親雖不在，細節引發作者悲傷。"
+],
+[
+"國學|歸有光生活於哪一朝？|明朝|唐朝|宋朝|清朝|歸有光（1507—1571）是明代散文家。",
+"國學|歸有光的號是？|震川|東坡|昌黎|六一|歸有光號震川，世稱震川先生。",
+"國學|歸有光與哪一古文流派有關？|唐宋派|桐城派|公安派|竟陵派|歸有光是明代唐宋派的代表作家。",
+"國學|唐宋派推崇的文章典範是？|唐宋古文|漢賦駢文|元雜劇|明清小說|唐宋派倡導學習唐宋古文傳統。",
+"國學|《項脊軒志》的文類是？|記敘抒情散文|章回小說|律詩|戲曲|以書齋為核心，記人敘事並抒發情感。",
+"國學|下列何人並非唐宋八大家？|歸有光|韓愈|柳宗元|曾鞏|歸有光是明代文人，不在唐宋八大家之列。",
+"國學|唐宋八大家中的唐代人物有？|韓愈、柳宗元|歐陽脩、蘇軾|王安石、曾鞏|蘇洵、蘇轍|八大家中韓愈、柳宗元屬唐代，其餘六位屬宋代。",
+"國學|蘇洵、蘇軾、蘇轍合稱？|三蘇|三曹|三袁|三謝|三蘇均名列唐宋八大家。",
+"國學|古代科舉「殿試」第一名稱？|狀元|會元|解元|榜眼|殿試第一名是狀元。",
+"國學|鄉試第一名稱？|解元|狀元|會元|探花|鄉試第一名為解元。",
+"國學|會試第一名稱？|會元|解元|狀元|榜眼|會試第一名為會元。",
+"國學|「志」用於篇名時常有何特色？|記述事物並寄寓情感|只寫律詩|專指官府詔令|必然是戰爭史|「志」常用於記述人物、事物、建築或經歷。"
+],
+[
+"人物|作者之妻來到軒中，常做何事？|問古事或憑几學書|烹飪宴客|練劍習武|操練兵馬|「時至軒中，從余問古事，或憑几學書」。",
+"字義|「憑几學書」的「書」指？|寫字|讀小說|寫奏章|借書|書在此為書寫、習字。",
+"字義|「其制稍異於前」的「制」是？|規模、形制|制度法令|製作食品|治理天下|妻亡後作者再修軒，形制稍有不同。",
+"理解|作者為何在妻亡後修葺項脊軒？|重整舊居並延續記憶|擴建官署|防禦外敵|建造祠堂|「余既為此志，後五年，吾妻來歸」，後又修葺，記憶逐層累積。",
+"字義|「吾妻來歸」的「歸」是？|女子出嫁|回娘家|返回故鄉|歸還財物|古文「歸」可指女子出嫁。",
+"課文|妻子回娘家後，轉述什麼？|小妹們好奇項脊軒|祖母來訪|學堂考試|鄰居失火|「聞姊家有閣子，且何謂閣子也？」",
+"理解|妻子向作者問古事，透露兩人？|相伴讀書的日常親密|彼此冷淡|爭奪家產|師生對立|從尋常互動呈現夫妻情感。",
+"課文|篇末提到哪種樹木？|枇杷樹|柳樹|桃樹|松樹|結尾「庭有枇杷樹」，是全文名句。",
+"課文|枇杷樹是誰親手種植的？|亡妻|祖母|老嫗|鄰人|「吾妻死之年所手植也」，指亡妻去世那年所種。",
+"字義|「所手植也」的「手」用法是？|名詞作狀語，親手|代詞，指你|形容詞，細小|動詞，揮手|「手」修飾植，意指親手種植。",
+"修辭|「亭亭如蓋」使用何種修辭？|譬喻|排比|設問|反語|將枝葉繁茂的樹冠比作傘蓋。",
+"理解|枇杷樹「今已亭亭如蓋矣」蘊含？|歲月流逝與對亡妻的追思|盼望升官|讚美農業|炫耀園藝|樹在成長、人已不在，以景結情，更顯思念。"
+]
+];
+const bank=data.flatMap((items,chapter)=>items.map((line,index)=>{const [cat,q,a,b,c,d,e]=line.split("|");return {id:chapter+"-"+index,chapter,cat,q,choices:[a,b,c,d],answer:a,why:e}}));
+const $=id=>document.getElementById(id);const KEY="xiangji-seek-light-v1";
+let s;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}
+if(!s||!Array.isArray(s.m)||s.m.length!==bank.length||!Array.isArray(s.w)||s.w.length!==bank.length){s={m:bank.map(()=>0),w:bank.map(()=>0),seen:bank.map(()=>0),correct:0,total:0}}
+let chapter=0,review=false,current=-1,locked=false,recent=[],audio=null,timer=null;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function render(){const mastered=s.m.filter(v=>v>=2).length;const wrong=s.w.filter(v=>v>0).length;$("correct").textContent=s.correct;$("done").textContent=mastered;$("wrong").textContent=wrong;$("total").textContent=s.total;$("progress").max=bank.length;$("progress").value=mastered;$("chapters").replaceChildren();names.forEach((name,i)=>{const b=document.createElement("button");const known=bank.filter((q,j)=>q.chapter===i&&s.m[j]>=2).length;b.className="chapter"+(i===chapter&&!review?" selected":"");b.innerHTML="<span>"+name+"</span><span class='num'>"+known+"/12</span>";b.onclick=()=>{chapter=i;review=false;$("review").classList.remove("active");ask()};$("chapters").append(b)})}
+function ask(){let pool=bank.map((q,i)=>i).filter(i=>review?s.w[i]>0:bank[i].chapter===chapter);if(!pool.length){if(review){review=false;$("review").classList.remove("active");$("speech").textContent="錯題都複習完啦！"}pool=bank.map((q,i)=>i).filter(i=>bank[i].chapter===chapter)}
+let fresh=pool.filter(i=>!recent.includes(i));if(fresh.length)pool=fresh;
+let weights=pool.map(i=>Math.max(.3,4+s.w[i]*5-s.m[i]*1.5));let total=weights.reduce((a,b)=>a+b,0),r=Math.random()*total,choice=pool.at(-1);for(let k=0;k<pool.length;k++){r-=weights[k];if(r<=0){choice=pool[k];break}}
+current=choice;recent.push(choice);if(recent.length>Math.min(7,bank.length-1))recent.shift();locked=false;const q=bank[current];$("stage").textContent=review?"☁ 錯題回憶":names[q.chapter];$("category").textContent=q.cat;$("question").textContent=q.q;$("answers").replaceChildren();$("feedback").className="feedback";$("feedback").textContent="選擇你認為正確的答案，讓記憶的光點重新亮起。";$("next").disabled=true;shuffle([...q.choices]).forEach(t=>{const b=document.createElement("button");b.className="answer";b.textContent=t;b.onclick=()=>answer(t,b);$("answers").append(b)});render()}
+function answer(t,clicked){if(locked)return;locked=true;const q=bank[current],ok=t===q.answer;s.total++;s.seen[current]=(s.seen[current]||0)+1;if(ok){s.correct++;s.m[current]=Math.min(2,s.m[current]+1);s.w[current]=Math.max(0,s.w[current]-1)}else{s.w[current]=Math.min(8,s.w[current]+2);s.m[current]=Math.max(0,s.m[current]-1)}
+[...$("answers").children].forEach(b=>{b.disabled=true;if(b.textContent===q.answer)b.classList.add("good");else if(b===clicked)b.classList.add("bad")});
+$("feedback").className="feedback "+(ok?"correct":"wrong");$("feedback").textContent=(ok?"✦ 太好了，你拾回一束微光！":"☁ 再記住一次，這道題稍後會更常出現。")+"\n正確答案："+q.answer+"\n解析："+q.why;$("speech").textContent=ok?"你真棒！光又亮了一點。":"我會陪你再練習～";$("next").disabled=false;save();render()}
+$("next").onclick=ask;$("review").onclick=()=>{review=!review;$("review").classList.toggle("active",review);ask()};$("reset").onclick=()=>{if(confirm("確定清除這個遊戲在本瀏覽器的學習紀錄？")){s={m:bank.map(()=>0),w:bank.map(()=>0),seen:bank.map(()=>0),correct:0,total:0};recent=[];save();ask()}};
+$("music").onclick=async()=>{if(timer!==null){clearInterval(timer);timer=null;await audio.close();audio=null;$("music").textContent="♫ 開啟音樂";return}try{audio=new (window.AudioContext||window.webkitAudioContext)();await audio.resume();const notes=[261.63,293.66,329.63,392,440,392,329.63,293.66,261.63,196,220,261.63];let n=0;function play(){const o=audio.createOscillator(),g=audio.createGain();o.type="sine";o.frequency.value=notes[n++%notes.length];g.gain.setValueAtTime(.0001,audio.currentTime);g.gain.exponentialRampToValueAtTime(.048,audio.currentTime+.12);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+1.45);o.connect(g).connect(audio.destination);o.start();o.stop(audio.currentTime+1.5)}play();timer=setInterval(play,920);$("music").textContent="♫ 關閉音樂"}catch(e){$("music").textContent="音效無法使用"}};
+ask();
+</script></body></html>
